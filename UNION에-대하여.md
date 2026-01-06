@@ -1,4 +1,3 @@
-- UNION은 영남대학교에서 창립된 수학과 동아리입니다.
-- UNION에서는 아래와 같은 활동들을 합니다.
 
 
+[UNION.pdf](https://github.com/user-attachments/files/24449138/UNION.pdf)
