@@ -1,2 +1,0 @@
-slide_bar_1
-slide_bar_2
